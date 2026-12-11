@@ -227,8 +227,7 @@ for epoch in range(num_epochs):
 
 ```
 
-<img width="389" height="389" alt="image" src="https://github.com/user-attachments/assets/a29fb6ba-071c-4409-b389-f469aa3d5fd0" />
-
+<img width="1918" height="1075" alt="image" src="https://github.com/user-attachments/assets/3ad805c7-f2a5-41b2-859d-b4e8db98ebcd" />
 
 ## Conclusion
 
