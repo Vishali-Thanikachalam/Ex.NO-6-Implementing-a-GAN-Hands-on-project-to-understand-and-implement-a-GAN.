@@ -227,6 +227,9 @@ for epoch in range(num_epochs):
 
 ```
 
+<img width="389" height="389" alt="image" src="https://github.com/user-attachments/assets/a29fb6ba-071c-4409-b389-f469aa3d5fd0" />
+
+
 ## Conclusion
 
 Thus, a Generative Adversarial Network (GAN) was successfully implemented and trained on the CIFAR-10 dataset to generate synthetic images through adversarial training.
